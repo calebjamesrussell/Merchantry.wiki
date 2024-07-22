@@ -1,1 +1,2 @@
-Welcome to the Merchantry-WIP wiki!
+Welcome to the Merchantry wiki!
+It is empty for now.
